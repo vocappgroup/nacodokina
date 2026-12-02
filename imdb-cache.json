@@ -1086,5 +1086,42 @@
   "title": "Siblings",
   "year": 2025,
   "poster": "https://image.tmdb.org/t/p/w342/toPaHeoiPLRG0LJ4DZYXuIwT8W9.jpg"
+ },
+ "dd458c46-76b7-4909-9f09-7c941894e1e8": {
+  "id": "tt3294206",
+  "tmdbId": 285208,
+  "title": "Casper and Emma's Wonderful Christmas",
+  "year": 2014,
+  "poster": "https://image.tmdb.org/t/p/w342/2Me5QtYRfQIAW1loCgNbLBuHFBv.jpg"
+ },
+ "ecfb62ed-8058-4b8c-9e34-ab2d70c2632e": {
+  "id": "tt32432428",
+  "tmdbId": 1078446,
+  "title": "Violent Night 2",
+  "year": 2026,
+  "poster": "https://image.tmdb.org/t/p/w342/3yG1gcbTUFueYZh5NE0ReLRAe6U.jpg"
+ },
+ "cfeb615f-0904-43ad-b7e3-1ee9a2367bee": null,
+ "1da5063c-9626-4fa3-abe3-a986c7125e6c": {
+  "id": "tt36415529",
+  "tmdbId": 1452168,
+  "title": "Behemoth!",
+  "year": 2026,
+  "poster": "https://image.tmdb.org/t/p/w342/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg"
+ },
+ "bc6376c1-166b-4827-9ff3-46292c171465": {
+  "id": "tt37281055",
+  "tmdbId": 1514026,
+  "title": "Buddy",
+  "year": 2026,
+  "poster": "https://image.tmdb.org/t/p/w342/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg"
+ },
+ "e315772b-c13a-49cb-848d-011ec338e9a4": null,
+ "44551c9d-4155-4536-9f5b-dea8e45f14c4": {
+  "id": "tt22084616",
+  "tmdbId": 969681,
+  "title": "Spider-Man: Brand New Day",
+  "year": 2026,
+  "poster": "https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg"
  }
 }
