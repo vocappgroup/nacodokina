@@ -1131,5 +1131,20 @@
   "title": "A Mouse Hunt for Christmas",
   "year": 2025,
   "poster": "https://image.tmdb.org/t/p/w342/2LgEDVRubQNsWzgJaUfIV4DcW7S.jpg"
+ },
+ "4b859522-0a54-4bf7-b315-0aaa28bd7a87": null,
+ "b89604fa-963e-43be-8878-5c2fa5805906": {
+  "id": "tt29010529",
+  "tmdbId": 1173147,
+  "title": "Brightly Shining",
+  "year": 2025,
+  "poster": "https://image.tmdb.org/t/p/w342/CeBPgOEcB4JiVYKeePp5WUevWL.jpg"
+ },
+ "9a836331-f1d7-4778-b3e5-e22076f905bf": {
+  "id": "tt35820129",
+  "tmdbId": 1455686,
+  "title": "Mission Santa: Yoyo To The Rescue",
+  "year": 2025,
+  "poster": "https://image.tmdb.org/t/p/w342/t0OORtaTEQGbkATnR0Qfa5t4wgP.jpg"
  }
 }
