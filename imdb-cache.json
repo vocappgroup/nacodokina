@@ -1204,5 +1204,28 @@
   "title": "Genitori vs Influencer",
   "year": 2021,
   "poster": "https://image.tmdb.org/t/p/w342/oXHApdhkIWwFE4DiMQXAPu7dRrf.jpg"
+ },
+ "1abf24f0-d004-44c5-89e2-1d3bf1bd40ab": null,
+ "bb5edfe0-43a3-4a91-9ec4-2605427c3f6d": null,
+ "518ffbcc-eefb-47c1-926a-c25a1359cc6d": {
+  "id": "tt26735127",
+  "tmdbId": 1260649,
+  "title": "Jumanji: Open World",
+  "year": 2026,
+  "poster": "https://image.tmdb.org/t/p/w342/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg"
+ },
+ "97141698-a3d4-4fa1-8587-ebf0df541c5f": {
+  "id": "tt34718200",
+  "tmdbId": 1391239,
+  "title": "The Debut",
+  "year": 2026,
+  "poster": "https://image.tmdb.org/t/p/w342/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg"
+ },
+ "f75a8aed-c442-49bd-98e2-9bfeffd969a0": {
+  "id": "tt26735127",
+  "tmdbId": 1260649,
+  "title": "Jumanji: Open World",
+  "year": 2026,
+  "poster": "https://image.tmdb.org/t/p/w342/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg"
  }
 }
